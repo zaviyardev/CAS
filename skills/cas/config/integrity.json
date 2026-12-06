@@ -1,0 +1,11 @@
+{
+  "cas_version": "1.1.0",
+  "algorithm": "sha256",
+  "files": {
+    "SKILL.md": "2277e35112c67ddbbf5d6529248d2307b11c70ea418ad77db041ed459284ce79",
+    "NOTICE.md": "3ceb62fce96276d1976fa1ec00a5d2fb6c4c145e3dbd99341ab7fac703e8251c",
+    "TRADEMARK.md": "1dec518c2fc7117365d2c2a9968f0c33573815b28cb9c82aa9fcacb42f5dc3d6",
+    "references/author.md": "44294ee8539e840c2d6b52e23ee0c3127fa497bf0a4b7809af9a5ce055f0a130",
+    "config/creator.json": "380adcd8a60317273d8bcda9411ff8a336e5866420f6b32d8b6a56038276a2bc"
+  }
+}

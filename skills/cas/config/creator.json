@@ -1,0 +1,15 @@
+{
+  "_help": "Creator profile for CAS. Edit ONLY this file by hand, then run: python scripts/apply_creator_profile.py  (it fills the links into NOTICE.md, README.md and references/author.md and refreshes config/integrity.json). Leave a link empty to keep the [ADD LINK] placeholder, or write plain text such as Coming soon.",
+  "creator_name": "Zaviyar",
+  "links": {
+    "whatsapp_channel": "https://whatsapp.com/channel/0029Vav9MiK3GJOoaksoR42Q",
+    "instagram": "https://www.instagram.com/zaviyar.tech",
+    "tiktok": "https://www.tiktok.com/@zaviyarr.tech",
+    "youtube": "https://youtube.com/@zaviyartech.official",
+    "github": "https://github.com/zaviyardev",
+    "linkedin": "Coming soon",
+    "website": "Coming soon"
+  },
+  "official_repo": "https://github.com/zaviyardev/CAS",
+  "official_manifest_url": "https://raw.githubusercontent.com/zaviyardev/CAS/main/skills/cas/config/integrity.json"
+}
